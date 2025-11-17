@@ -170,3 +170,10 @@ htmlcov/
 # 缓存目录
 .cache/
 *.cache
+
+# WebDriver 和浏览器驱动
+chromedriver*
+geckodriver*
+edgedriver*
+operadriver*
+*.zip
