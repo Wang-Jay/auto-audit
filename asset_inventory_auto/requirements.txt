@@ -1,0 +1,19 @@
+# 使用方法：
+# 1. 安装依赖：pip install -r requirements.txt
+# 2. 配置.env文件：复制.env.example为.env，填入API密钥
+# 3. 运行程序：python run.py
+#
+# 功能说明：
+# - 自动登录epandian.com网站
+# - 设置筛选条件为"已盘"+"未审核"
+# - 每页显示100条记录
+# - 双模型识别图片中的资产编码
+# - 自动比对并审批通过/跳过
+# - 支持断点续传和详细日志记录
+
+selenium==4.15.2
+webdriver-manager==4.0.1
+Pillow==10.1.0
+requests==2.31.0
+python-dotenv==1.0.0
+openpyxl==3.1.2
